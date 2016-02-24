@@ -1,3 +1,5 @@
+The following code is being archived. This was needed when the projectiles were of irregular shape and had a defined front.
+
 ```javascript
 Projectile.prototype.draw = function(ctx) {
     ctx.save();
